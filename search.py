@@ -7,7 +7,7 @@ documents = [
     "A failed payment is returned to the sender within two working days.",
     "Customers can reset their password from the login page.",
 ]
-question = "What is the interest rate on a home loan?"
+question = "When will I get my money back if a transfer fails?"
 
 
 document_vectors = model.encode(documents)
